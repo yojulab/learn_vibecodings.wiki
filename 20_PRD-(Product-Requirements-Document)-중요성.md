@@ -2,15 +2,6 @@
 - PRD (Product Requirements Document)는 기획자, 디자이너, 개발자, QA, PO 등 다양한 실무자들과 협업하는 과정에서 중요한 기준 문서.
 - 요구사항의 명확화, 기능 설계, 우선순위, 예외 처리 등 제품 개발 전 과정을 포괄하며, 실무에서는 미흡한 PRD가 프로젝트 리스크로 직결
 
-```mermaid
-flowchart TB
-    A["Step 1:\nProblem Definition"] --> B["Step 2:\nTarget User and Use Case"] --> C["Step 3:\nKey Features and Scope"] --> D["Step 4:\nData Flow and Architecture"] --> E["Step 5:\nUI UX and Interaction"]
-    F["Step 6:\nTechnical Stack and Constraints"] --> G["Step 7:\nEvaluation and Metrics"] --> H["Step 8:\nTimeline and Milestones"] --> I["Step 9:\nTesting and Quality"]
-
-  %% 두 줄 간 연결 
-  E --> F
-```
-
 ## 단계별 설명 및 문답 예시
 
 단계 | 주요 질문 | 목적
@@ -24,6 +15,27 @@ flowchart TB
 ⑦ 성과 측정 기준 | 성공 여부는 어떻게 판단할 것인가? | 목표 달성 여부 추적 지표 설정
 ⑧ 일정 계획 | 주요 마일스톤과 단계별 일정은? | 개발 및 협업 단계 관리
 ⑨ 테스트 전략 | 어떤 방식으로 품질을 검증할 것인가? | TDD / E2E 등 전략 및 도구 선정
+
+```mermaid
+
+mindmap
+  root(("고려 요소"))
+      효과적인 프롬프팅
+        구체적 맥락 제공
+        사용자 시나리오 설명
+        기술적 제약 명시
+        코드 스타일 명시
+    품질 보장
+      보안 검토
+      비즈니스 로직 검증
+      성능/확장성 고려
+      의존성 및 라이선스 검토
+    협업 및 문서화
+      기능별 브랜치 전략
+      AI 대화 로그 포함 PR
+      자동화 테스트 우선 적용
+      Swagger 문서 자동화
+```
 
 ## Prompt 예시
 ```prompt
