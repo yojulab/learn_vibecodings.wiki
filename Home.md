@@ -1,3 +1,5 @@
+- [바이브 코딩](https://ugijdyat.gensparkspace.com/)
+
 ## 정의
 
 **VIBE 코딩**은 AI 연구자 Andrej Karpathy가 제시한 AI 중심 개발 패러다임으로, 개발자가 자연어로 의도를 표현하면 AI가 이를 실행 가능한 코드로 변환하는 방식입니다. 개발자는 코드 작성자에서 AI 시스템을 지휘하는 지휘자 역할로 전환됩니다.
