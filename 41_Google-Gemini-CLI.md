@@ -1,4 +1,4 @@
-- [Google Gemini CLI](https://zqfdpqyp.gensparkspace.com/)
+- [Gemini CLI 완벽 가이드](https://jcfvamoe.gensparkspace.com/)
 
 ## Gemini CLI란 무엇인가?
 
